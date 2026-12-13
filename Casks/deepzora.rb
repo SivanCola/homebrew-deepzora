@@ -6,32 +6,32 @@ cask "deepzora" do
     end
   end
 
-  version "0.0.10"
+  version "0.0.13"
 
   on_macos do
     on_arm do
-      sha256 "61ee5134f868428ebd2d598b882eae4f008fb7db284440ea93b9811bd1b44407"
+      sha256 "6e3353e6758bed0a720819e960db3f03a6ec56630a30aff1c8fa81374470f181"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "82606ec2a37355676d2fee4c8ecb9ea01e866027b66433856c621aeda05ae77c"
+      sha256 "90751b4dc67445ddd2e6f74b0205a6b3f7d4c107685921a323e3e78c7354b9e2"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "06df1ec8261ab97c9005b1268b2fd04c2943b41e712fab6feb4046a66eee27b0"
+      sha256 "d989455d25947ca872e961a21c9a8b68bcde9e18593433bb829843f9bfd4a86d"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "14bbd8560a5beb732d04ce2efb66a514a8681f59ecd13574b117b6d2bba9c935"
+      sha256 "92ddb2604fac8e2ef7e0f710c4689e120f42e727e1e0005c755d2ccece17acc3"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-linux-amd64.tar.gz"
     end
   end
 
   name "deepzora"
   desc "Cache-first DeepSeek coding agent for the terminal."
-  homepage "https://deepzora.com"
+  homepage "https://deepzora.app"
 
   livecheck do
     skip "Auto-generated on release."
