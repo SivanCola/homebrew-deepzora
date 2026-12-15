@@ -6,25 +6,25 @@ cask "deepzora" do
     end
   end
 
-  version "0.0.15"
+  version "0.0.16"
 
   on_macos do
     on_arm do
-      sha256 "779decffaadba658fcbea8abc13dc72fe56b4c6535be6abd6f2a871f1e2b4cd6"
+      sha256 "0292c6d544619bd972d55a80425962a14b2efa16d743f79e125e1e58f467dc39"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "986691dc06115b6b646dae4f0f93e0bdc65539ebb2e0529b54624840576b9bcb"
+      sha256 "4ab3607a2217a8c284d3370c810bc9d8c2c38ac430f9fe28c4999ee515b05470"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "26eec80ecd8105497e91676bdc907e001f708258684a4f6703b206d5f486d2f5"
+      sha256 "3a3cc731bd9ee0e40f8423b1bc65d7afbc2bd5c39099176bde30f73d04a91f92"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "a0017af84f90938c167ac65435b941ea2f7e79191136370c3efafb9c94e43908"
+      sha256 "4248dc55c5f2f8497c9f35800da0a590f80790c55ef8a59fa365ea45df266dd7"
       url "https://github.com/SivanCola/deepzora/releases/download/v#{version}/deepzora-linux-amd64.tar.gz"
     end
   end
